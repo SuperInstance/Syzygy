@@ -152,7 +152,7 @@ Each promise is laid out with its mechanism, its tests and its known gaps in **[
 
 And the tests are themselves tested. A **mutation gauge** ([V01](docs/marks/V01-kernel-oracle-mutant-gauge.md)) plants 42 realistic bugs, one at a time, and confirms that the suite catches every one that can be caught (41/41; one is provably harmless). When it was first run it found six gaps, and `test_fused.c` grew from 43 to 61 checks to close them. How all of this fits together is in **[docs/verifying.md](docs/verifying.md)**.
 
-CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) re-runs every row of this table on every push.
+CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) re-runs these rows on every push, except the last: the in-browser count is something you watch on the page (150/150 was one recorded headless run).
 
 ---
 
